@@ -21,6 +21,7 @@ jobs:
           npm install
           npx cap add android
           npx cap sync android
+          cp assets/*.png assets/logo.png || true
           npx --yes @capacitor/assets generate --android --iconBackgroundColor '#ffffff'
           cd android
           chmod +x gradlew
